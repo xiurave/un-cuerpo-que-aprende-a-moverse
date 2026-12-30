@@ -47,7 +47,19 @@ Dos agentes de inteligencia artificial, a los que llamamos Basho y Mixtli, condu
 
 ▶ **[Video 3: dos cuerpos, una tarea](videos/03_dos_cuerpos_una_tarea.mp4)**. Se reparten los botones hablando, se estorban, se rozan, Mixtli se cae y vuelve a intentarlo, y Basho se hace a un lado para darle paso. A los cinco minutos y medio la pantalla marca «Completada». El video va acelerado; la velocidad aparece abajo.
 
-En esta prueba empezaron a unos pasos de la mesa. Antes les pedimos buscarse y encontrarla en un laberinto completo, y no lo lograron: en 13 minutos no llegaron a reunirse. Nos enseñó qué le falta al cuerpo: dar pasos de lado y despegarse mejor de los muros. Además, cuando un cuerpo se cae, la simulación todavía lo vuelve a poner de pie. Que se levante con su propia fuerza es lo que estamos trabajando ahora.
+En esta prueba empezaron a unos pasos de la mesa. Antes les pedimos buscarse y encontrarla en un laberinto completo, y no lo lograron: en 13 minutos no llegaron a reunirse. Nos enseñó qué le falta al cuerpo: dar pasos de lado y despegarse mejor de los muros. Además, cuando un cuerpo se caía, la simulación lo volvía a poner de pie. Que se levantara con su propia fuerza fue el siguiente paso.
+
+### 4. Cambiar de postura y levantarse
+
+El cuerpo ya se sienta, se pone en cuclillas y se levanta cuando la mente se lo ordena. Y si se cae, se pone de pie solo.
+
+Levantarse es un reflejo: nadie se lo ordena. El cuerpo siente cómo quedó; si está boca arriba, rueda; después apoya las manos, recoge las piernas, pasa el peso a los pies y se endereza. Lo hace con la fuerza de sus articulaciones, sin que nada lo cargue. Ya de pie, avisa y espera la siguiente orden, porque decidir qué hacer le toca a la mente.
+
+[![Cambiar de postura y levantarse](img/04.jpg)](videos/04_posturas_y_levantarse.mp4)
+
+▶ **[Video 4: cambiar de postura y levantarse](videos/04_posturas_y_levantarse.mp4)**. Se sienta y se levanta; se pone en cuclillas, y se cae hacia adelante; al final se cae de espaldas mientras camina, se levanta y sigue obedeciendo. Las caídas las provocamos con un empujón.
+
+En piso libre se levanta de forma confiable, aunque más despacio que una persona. En pasillos angostos casi nunca lo logra todavía, porque los brazos topan con los muros; si tarda demasiado, la simulación lo pone de pie. Eso es lo que sigue.
 
 ## Cómo trabajamos
 
@@ -67,6 +79,8 @@ This project aims to train a system to control a simulated human body in an envi
 
 The body was sculpted and rigged in Blender, then moved to a physics engine (Godot), where nothing holds it up: if it does not balance, it falls.
 
-In the third video, two agents share a room, talk to each other and coordinate to press two buttons at the same time. They started a few steps from the table; in an earlier test they had to find each other and the table inside a full maze, and they did not succeed. When a body falls, the simulation still puts it back on its feet. Getting up by its own strength is what we are working on now.
+In the third video, two agents share a room, talk to each other and coordinate to press two buttons at the same time. They started a few steps from the table; in an earlier test they had to find each other and the table inside a full maze, and they did not succeed. At that stage, when a body fell, the simulation put it back on its feet.
+
+In the fourth video, the body sits, squats and stands up on command, and gets up by its own strength after a fall. Getting up is a reflex: no one orders it. It works reliably on open floor, though more slowly than a person. In narrow corridors it still rarely succeeds, because the arms hit the walls, and after a while the simulation puts the body back on its feet. That is what we are working on next.
 
 The project is still in a learning stage. We will publish more videos as new milestones are reached. For now we share only this general explanation and the videos, with no code or data.
